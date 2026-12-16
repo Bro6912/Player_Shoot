@@ -1,0 +1,22 @@
+# Python
+*.pyc
+__pycache__/
+*.pyw
+
+# Virtual Environment
+.venv/
+
+# High Scores (runtime data)
+highscores.json
+
+# Pygame/Build artifacts
+*.ogg
+*.wav
+*.mp3
+
+# VS Code settings (per-user, not project)
+.vscode/settings.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
